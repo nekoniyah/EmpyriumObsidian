@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 Le système de magie d’Empyrium repose sur plusieurs piliers :
 - La coût est la ressource : l’Anima
 - Un Sort doit être lancé par le biais d’une représentation visuelle (ou mentale) de la structure de ce sort.

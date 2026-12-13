@@ -27,23 +27,14 @@ Chaque carte a une ou plusieurs identités et une affinité avec un ou plusieurs
 Règles de Base
 
 - **Taille d’un Deck** : 40 cartes minimum.
-    
 - **Nombre de Copie d’une carte** : Jusqu’à 4.
-    
 - **Main de Départ** : 6 cartes.
-    
 - **Vie de Départ** : 30 de Vie.
-    
 - **Taille d’une Main Maximum** : Aucune.
-    
 - **Restrictions d’Archétype dans un Deck** : Aucune.
-    
     - _Contrairement au format Commander dans Magic, Beastborn accepte n’importe quelle couleur (Archetype) dans un deck, c’est au joueur de décider._
-        
-- Les effets des cartes priment toujours sur les règles du jeu.
-    
-- Les négatifs priment sur les positifs :
-    
+- Les effets des cartes priment toujours sur les règles du jeu.    
+- Les négatifs priment sur les positifs : 
 
 ## Plateau
 
@@ -145,7 +136,7 @@ Une unité alliée qui n’est pas prête ne peut pas attaquer, mais peut être 
 
 ## Étapes
 
-1. **Étape de** **Débu****t**
+1. **Étape de** **Début**
     
     1. Piocher 1 Carte
         

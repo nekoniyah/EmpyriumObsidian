@@ -1,0 +1,1 @@
+Empyrium MC is a modern fantasy MMORPG Minecraft Server where you start as a Human, Faunid or Angel, and explore a fresh new pregenerated world with social interactions, exploration and building. Create your own communities, sell and buy in the player or admin shop and defy other races in a world of rivalry and wonder.

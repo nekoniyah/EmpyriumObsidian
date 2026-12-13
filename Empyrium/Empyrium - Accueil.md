@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 ![[Empyrium Map.png]]
 
 # L’Origine

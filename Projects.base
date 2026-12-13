@@ -1,0 +1,16 @@
+views:
+  - type: cards
+    name: Vue
+    filters:
+      not:
+        - file.path == "Projects.base"
+        - file.path == "Home.md"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.folder
+        direction: ASC
+    cardSize: 260
+    image: file.file
+    imageAspectRatio: 0.65

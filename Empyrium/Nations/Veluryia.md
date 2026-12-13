@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 **Veluryia** est une petite contrée et nation dirigée par les Félinades Empyréennes, des êtres puissants, gracieuses mais déconnecté des autres peuples.
 
 De part cette nature très convoitée des Félinades Empyréennes, leur pays est très vite devenue interdite aux voyageurs, à quelques exceptions de certains individus ambitieux et téméraires. Ces individus, appelés "Valystrées", ne sont pas là pour voir les Félinades Empyréennes ou juste être présentes, elles sont là pour devenir une version meilleur de elles-mêmes, acquérir du mérite.

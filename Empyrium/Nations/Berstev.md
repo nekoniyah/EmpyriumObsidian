@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 Pays exclusivement Humain et technologique, les autres races sont très rares, marginales et persecutées. A Berstev, on trouve énormément de gratte-ciels, dispositifs de haute technologie, et écrans publicitaires partout. La nuit, les néons de couleur illuminent les lieux.
 
 La capitale, **Brejki**, est l’une des plus grandes places commerciales d’Empyrium, avec une très grande variété d’armes boostées à la magie, des batteries magiques ou électriques, et plus (téléphones portables, ordinateurs, talkie-walkie, meubles, et autres produits industriels).

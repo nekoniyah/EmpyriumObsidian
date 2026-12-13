@@ -1,4 +1,3 @@
----
-dg-home: true
-dg-publish: true
----
+
+## Pages
+![[Projects.base]]

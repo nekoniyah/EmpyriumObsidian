@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 ![[Pasted image 20261026135409.png]]
 Art by **ArtByZephra**
 # Histoire

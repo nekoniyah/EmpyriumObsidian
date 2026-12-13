@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 ![[Pasted image 20261026135321.png]]
 shukoriivz09
 # Histoire

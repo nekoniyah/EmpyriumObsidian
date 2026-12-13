@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 Descendants des Dragons Empyréens, les Dragons "classiques" se trouvent largement en dessous des Anges hiérarchiquement.
 Il est dit qu'il existe deux grandes catégories de Dragons : les Dragons sauvages et les Dragons intelligents.
 
